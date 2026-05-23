@@ -65,7 +65,7 @@ def main():
         else:
             config = HarnessConfig(
                 game_id=args.game,
-                strategy_name=args.strategy or "graph_explorer",
+                strategy_name=args.strategy or "llm_agent",
             )
 
     # Override from CLI
